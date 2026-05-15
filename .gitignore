@@ -1,0 +1,39 @@
+.DS_Store
+
+# Local documentation and planning notes
+docs/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Logs
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+
+# Backend
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/log/*
+!backend/log/.keep
+backend/tmp/*
+!backend/tmp/.keep
+!backend/tmp/pids/
+!backend/tmp/pids/.keep
+!backend/tmp/storage/
+!backend/tmp/storage/.keep
+backend/storage/*
+!backend/storage/.keep
+backend/config/master.key
+backend/.kamal/secrets
+backend/public/assets
+backend/vendor/bundle/
